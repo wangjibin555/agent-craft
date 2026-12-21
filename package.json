@@ -1,0 +1,23 @@
+{
+  "name": "agent-craft",
+  "version": "1.0.0",
+  "description": "Bilingual field guides and reusable skills for AI agents",
+  "scripts": {
+    "test": "node build.mjs",
+    "build": "node build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wangjibin555/agent-craft.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/wangjibin555/agent-craft/issues"
+  },
+  "homepage": "https://github.com/wangjibin555/agent-craft#readme",
+  "dependencies": {
+    "marked": "^15.0.12"
+  }
+}
