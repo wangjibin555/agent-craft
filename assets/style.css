@@ -67,6 +67,6 @@ article{font-size:17px}
 .intro{padding-top:32px}
 }
 header{position:sticky;top:0;z-index:2;background:var(--paper)}
-html{scroll-padding-top:108px}
+[id]:is(h2,h3,div,details){scroll-margin-top:136px}
 aside{top:110px;max-height:calc(100vh - 130px)}
-@media(max-width:800px){html{scroll-padding-top:126px}}
+@media(max-width:800px){[id]:is(h2,h3,div,details){scroll-margin-top:154px}}
