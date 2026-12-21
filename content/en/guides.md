@@ -53,6 +53,10 @@ Choose an entry point based on the problem at hand and adapt as evidence develop
 | A breakpoint is known but its cause remains unclear | `root-cause-recovery` | Run a minimal contrast experiment and replay the original path after repair |
 | Many tests fail or acceptance criteria are disputed | `triage-test-failures` | Group failures by cause and evaluate impact on the objective separately |
 | An upstream is unfinished or a component or integrated build needs acceptance | `verify-with-valid-upstream` | Drive the real consumer with valid input and observe independent results |
+| A decision mixes too many constraints | `struct-thinking` | Map dependencies and ask the decision maker to confirm the criteria |
+| An agent has tools but cannot choose a suitable method | `agent-autonomy-design` | Assign each decision to a human, the runtime or the agent |
+| A message arrived but implementation has no owner | `verify-dispatch` | Check ownership, effective permissions and the first observable result |
+| One task passed and the overall target is under review | `autonomous-loop-verification` | Verify the denominator, time window and counterexamples before generalizing |
 
 One common composition is to establish responsibilities with supervision, locate breakpoints with workflow tracing, carry out repairs with root-cause recovery, triage any failing tests, and verify component and integrated results using valid upstream inputs. A straightforward problem with a known cause can proceed directly to repair and verification. The order depends on actual dependencies and evidence.
 

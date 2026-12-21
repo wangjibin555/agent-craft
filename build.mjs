@@ -19,7 +19,11 @@ for (const lang of ['zh','en']) {
     ['root-cause-recovery',t('根因分析与闭环恢复','Recover from a blocked task'),t('排障','Debugging'),t('同一个错误反复出现，怎样验证原因并让原任务继续？','Test a causal hypothesis and get the original task moving again.'),t('复现故障|提出假设|单变量对照|原路复验','Reproduce|Hypothesize|Change one variable|Replay')],
     ['trace-autonomous-workflow',t('自主任务全链路排障','Trace an autonomous workflow'),t('追踪','Tracing'),t('每一步都显示成功，为什么用户还没拿到结果？','Follow a single request across handoffs to find a missing outcome.'),t('选定请求|追踪交接|倒查结果|验证接续','Pick a request|Trace handoffs|Check the outcome|Verify recovery')],
     ['triage-test-failures',t('测试失败四类归因','Triage failing tests'),t('测试','Testing'),t('测试失败时，先分清产品缺陷、夹具错误、过时标准和环境差异。','Distinguish defects from bad fixtures, obsolete expectations and environment drift.'),t('保留现场|对照基线|分类归因|检验反例','Capture|Compare|Classify|Check counterexamples')],
-    ['verify-with-valid-upstream',t('正常上游模拟与真实下游验证','Verify with valid upstream input'),t('验证','Verification'),t('上游还在开发，怎样提前验证下游能自动完成任务？','Exercise a real consumer before its producer is ready.'),t('构造输入|触发真实下游|独立取证|合版贯通','Prepare input|Trigger consumer|Inspect evidence|Test end to end')]
+    ['verify-with-valid-upstream',t('正常上游模拟与真实下游验证','Verify with valid upstream input'),t('验证','Verification'),t('上游还在开发，怎样提前验证下游能自动完成任务？','Exercise a real consumer before its producer is ready.'),t('构造输入|触发真实下游|独立取证|合版贯通','Prepare input|Trigger consumer|Inspect evidence|Test end to end')],
+    ['agent-autonomy-design',t('Agent 自主能力架构','Design for agent autonomy'),t('架构','Architecture'),t('人决定哪些边界，程序核验哪些事实，哪些方法可以让 Agent 自己选？','Separate human decisions, runtime checks and the choices an agent can make.'),t('明确目标|划分权责|检查能力|验证边界','Define the goal|Assign decisions|Check capabilities|Test boundaries')],
+    ['verify-dispatch',t('派工核实与补位','Verify task pickup'),t('派工','Dispatch'),t('子任务已发出，怎样确认有人真正接手，并在交接中保住原目标？','Check who accepted a task, what changed and when a replacement is needed.'),t('核对任务|确认接手|检查首件|验证交付','Check scope|Confirm ownership|Inspect first work|Verify delivery')],
+    ['autonomous-loop-verification',t('自主任务的效果验收','Verify autonomous outcomes'),t('验收','Acceptance'),t('一次跑通能证明什么？用反例、样本和真实结果判断任务是否达标。','Distinguish a successful first run from reliable results across the full workload.'),t('定义效果|构造反例|核实首例|评估整体','Define outcomes|Test counterexamples|Verify one run|Assess the cohort')],
+    ['struct-thinking',t('结构化思考','Structure a decision'),t('决策','Decisions'),t('拆开复杂问题，找出关键依赖，再用明确的标准比较选项。','Break a decision into parts, map dependencies and weigh options against explicit criteria.'),t('拆解问题|连接条件|明确标准|做出判断','Decompose|Connect|Set criteria|Decide')]
   ]
   const library=t('技能库','Skills'), guides=t('实践指南','Guides'), install=t('安装与使用','Installation')
   function page(slug,title,body) {
@@ -41,13 +45,13 @@ for (const lang of ['zh','en']) {
   <rect x="-122" y="-122" width="244" height="244" rx="15" fill="var(--paper)" stroke-width="2"/>
   ${Array.from({length:17},(_,k)=>`<rect x="${-110+k*5}" y="${-110+k*5}" width="${220-k*10}" height="${220-k*10}" rx="${10+k}" transform="rotate(${k*(i+1)*.8})"/>`).join('')}
   <circle r="18" fill="currentColor"/></g>`).join('')}</svg>`
-  page('',library,`<section class="hero"><div><small>FIELD NOTES &nbsp; / &nbsp; VOL. 01</small>
-  <h1>Agent Craft</h1><p>${t('给 AI Agent 的工程实践手册。用五个可安装的技能和十五个案例，学会分工、排障和验证交付。','A field manual for AI agents. Five installable skills and fifteen worked examples for coordinating work, debugging failures and verifying delivery.')}</p>
+  page('',library,`<section class="hero"><div><small>FIELD NOTES &nbsp; / &nbsp; VOL. 02</small>
+  <h1>Agent Craft</h1><p>${t(`给 AI Agent 的工程实践手册。用 ${list.length} 个可安装的技能和 ${list.length * 3} 个案例，练习决策、分工、排障和验收。`,`A field manual for AI agents. ${list.length} installable skills and ${list.length * 3} worked examples for making decisions, coordinating work and verifying outcomes.`)}</p>
   <a class="btn" href="#skills">${t('浏览技能','Browse skills')} ↓</a>　<a href="${url('guides')}">${guides} ↗</a></div>${art}</section>
-  <div class="tools" id="skills"><h2>${library} <small>/ 05</small></h2>
+  <div class="tools" id="skills"><h2>${library} <small>/ ${String(list.length).padStart(2,'0')}</small></h2>
   <input type="search" aria-label="${t('搜索技能','Search skills')}" placeholder="${t('搜索技能或场景','Search skills')}">
   <select aria-label="${t('分类','Category')}"><option value="">${t('全部分类','All categories')}</option>${list.map(r=>`<option>${r[2]}</option>`).join('')}</select></div>
-  ${list.map(([id,name,type,desc],i)=>`<a class="row" data-type="${type}" href="${url(id)}"><small>0${i+1}</small><div><strong>${name}</strong><small>${id}</small></div><p>${desc}</p><span>↗</span></a>`).join('')}
+  ${list.map(([id,name,type,desc],i)=>`<a class="row" data-type="${type}" href="${url(id)}"><small>${String(i+1).padStart(2,'0')}</small><div><strong>${name}</strong><small>${id}</small></div><p>${desc}</p><span>↗</span></a>`).join('')}
   <p id="empty" hidden>${t('没有匹配结果，请更换关键词或分类。','No matches. Try another search or category.')}</p>
   <div class="tools"><h2>${t('快速开始','Quick start')}</h2></div>
   ${t('打开一篇技能介绍，下载对应语言的 ZIP，解压后将整个技能目录放入工具的技能目录。首次使用可直接复制案例提示词，在隔离环境中试跑。','Open a skill, download its ZIP and extract the folder into your skill directory. Try a sample prompt in an isolated workspace.')}
@@ -62,7 +66,16 @@ for (const lang of ['zh','en']) {
     else assert.deepEqual(shape,shapes.get(slug),slug)
     let extra=''
     if (!guide) {
-      assert.equal(shape.filter(s=>s==='### ').length,3,slug)
+      const prompts=[]
+      let inCase=false
+      for (const token of marked.lexer(md)) {
+        if (token.type==='heading' && token.depth<=3) {
+          inCase=token.depth===3
+          if (inCase) prompts.push(false)
+        }
+        if (inCase && token.type==='code' && token.text.trim()) prompts[prompts.length-1]=true
+      }
+      assert.deepEqual(prompts,[true,true,true], 'Expected three cases with prompts in '+dir)
       const source=read(dir+'/SKILL.md')
       assert(source.startsWith('---\nname: '+slug+'\ndescription: '))
       const file=slug+'-'+lang+'.zip'

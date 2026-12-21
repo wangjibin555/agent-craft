@@ -2,9 +2,9 @@
 
 [中文站](https://wangjibin555.github.io/agent-craft/) · [English site](https://wangjibin555.github.io/agent-craft/index-en.html) · [MIT](LICENSE)
 
-五个可独立安装的 AI Agent 技能、十五个虚构实操案例和四篇组合使用指南。中英文版本包含相同的任务、示例与验收条件。案例中的结果用于解释如何判断成功，不能作为性能测试数据。
+九个可独立安装的 AI Agent 技能、二十七个虚构实操案例和四篇组合使用指南。中英文版本包含相同的任务、示例与验收条件。案例中的结果用于解释如何判断成功，不能作为性能测试数据。
 
-Five standalone AI agent skills, fifteen fictional examples and four guides to combining them. Both languages cover the same tasks, examples and acceptance conditions. Example outcomes illustrate what to check and do not represent measured performance.
+Nine standalone AI agent skills, twenty-seven fictional examples and four guides to combining them. Both languages cover the same tasks, examples and acceptance conditions. Example outcomes illustrate what to check and do not represent measured performance.
 
 | 技能 | Field notes |
 | --- | --- |
@@ -13,6 +13,10 @@ Five standalone AI agent skills, fifteen fictional examples and four guides to c
 | [自主任务全链路排障](content/zh/trace-autonomous-workflow/article.md) | [Trace an autonomous workflow](content/en/trace-autonomous-workflow/article.md) |
 | [测试失败四类归因](content/zh/triage-test-failures/article.md) | [Triage failing tests](content/en/triage-test-failures/article.md) |
 | [正常上游模拟与真实下游验证](content/zh/verify-with-valid-upstream/article.md) | [Verify with valid upstream input](content/en/verify-with-valid-upstream/article.md) |
+| [Agent 自主能力架构](content/zh/agent-autonomy-design/article.md) | [Design for agent autonomy](content/en/agent-autonomy-design/article.md) |
+| [派工核实与补位](content/zh/verify-dispatch/article.md) | [Verify task pickup](content/en/verify-dispatch/article.md) |
+| [自主任务的效果验收](content/zh/autonomous-loop-verification/article.md) | [Verify autonomous outcomes](content/en/autonomous-loop-verification/article.md) |
+| [结构化思考](content/zh/struct-thinking/article.md) | [Structure a decision](content/en/struct-thinking/article.md) |
 | [实践指南](content/zh/guides.md) | [Guides](content/en/guides.md) |
 
 ## 安装 · Install
