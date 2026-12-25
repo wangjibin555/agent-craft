@@ -23,7 +23,8 @@ for (const lang of ['zh','en']) {
     ['agent-autonomy-design',t('Agent 自主能力架构','Design for agent autonomy'),t('架构','Architecture'),t('人决定哪些边界，程序核验哪些事实，哪些方法可以让 Agent 自己选？','Separate human decisions, runtime checks and the choices an agent can make.'),t('明确目标|划分权责|检查能力|验证边界','Define the goal|Assign decisions|Check capabilities|Test boundaries')],
     ['verify-dispatch',t('派工核实与补位','Verify task pickup'),t('派工','Dispatch'),t('子任务已发出，怎样确认有人真正接手，并在交接中保住原目标？','Check who accepted a task, what changed and when a replacement is needed.'),t('核对任务|确认接手|检查首件|验证交付','Check scope|Confirm ownership|Inspect first work|Verify delivery')],
     ['autonomous-loop-verification',t('自主任务的效果验收','Verify autonomous outcomes'),t('验收','Acceptance'),t('一次跑通能证明什么？用反例、样本和真实结果判断任务是否达标。','Distinguish a successful first run from reliable results across the full workload.'),t('定义效果|构造反例|核实首例|评估整体','Define outcomes|Test counterexamples|Verify one run|Assess the cohort')],
-    ['struct-thinking',t('结构化思考','Structure a decision'),t('决策','Decisions'),t('拆开复杂问题，找出关键依赖，再用明确的标准比较选项。','Break a decision into parts, map dependencies and weigh options against explicit criteria.'),t('拆解问题|连接条件|明确标准|做出判断','Decompose|Connect|Set criteria|Decide')]
+    ['struct-thinking',t('结构化思考','Structure a decision'),t('决策','Decisions'),t('拆开复杂问题，找出关键依赖，再用明确的标准比较选项。','Break a decision into parts, map dependencies and weigh options against explicit criteria.'),t('拆解问题|连接条件|明确标准|做出判断','Decompose|Connect|Set criteria|Decide')],
+    ['long-task-continuity',t('长程任务接续','Keep long tasks moving'),t('续接','Continuity'),t('用验收项推进，保留可复用证据，让下一轮从断点继续。','Advance by acceptance checks, preserve reusable evidence and resume from the last verified state.'),t('约定验收|完成一项|记录证据|从断点继续','Define checks|Advance one item|Record evidence|Resume from the checkpoint')]
   ]
   const library=t('技能库','Skills'), guides=t('实践指南','Guides'), install=t('安装与使用','Installation')
   function page(slug,title,body) {
