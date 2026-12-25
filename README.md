@@ -2,9 +2,9 @@
 
 [中文站](https://wangjibin555.github.io/agent-craft/) · [English site](https://wangjibin555.github.io/agent-craft/index-en.html) · [MIT](LICENSE)
 
-九个可独立安装的 AI Agent 技能、二十七个虚构实操案例和四篇组合使用指南。中英文版本包含相同的任务、示例与验收条件。案例中的结果用于解释如何判断成功，不能作为性能测试数据。
+十个可独立安装的 AI Agent 技能、三十个虚构实操案例和四篇组合使用指南。中英文版本包含相同的任务、示例与验收条件。案例中的结果用于解释如何判断成功，不能作为性能测试数据。
 
-Nine standalone AI agent skills, twenty-seven fictional examples and four guides to combining them. Both languages cover the same tasks, examples and acceptance conditions. Example outcomes illustrate what to check and do not represent measured performance.
+Ten standalone AI agent skills, thirty fictional examples and four guides to combining them. Both languages cover the same tasks, examples and acceptance conditions. Example outcomes illustrate what to check and do not represent measured performance.
 
 | 技能 | Field notes |
 | --- | --- |
@@ -17,6 +17,7 @@ Nine standalone AI agent skills, twenty-seven fictional examples and four guides
 | [派工核实与补位](content/zh/verify-dispatch/article.md) | [Verify task pickup](content/en/verify-dispatch/article.md) |
 | [自主任务的效果验收](content/zh/autonomous-loop-verification/article.md) | [Verify autonomous outcomes](content/en/autonomous-loop-verification/article.md) |
 | [结构化思考](content/zh/struct-thinking/article.md) | [Structure a decision](content/en/struct-thinking/article.md) |
+| [长程任务接续](content/zh/long-task-continuity/article.md) | [Keep long tasks moving](content/en/long-task-continuity/article.md) |
 | [实践指南](content/zh/guides.md) | [Guides](content/en/guides.md) |
 
 ## 安装 · Install
